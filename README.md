@@ -74,7 +74,7 @@ An end-to-end autonomy stack for the BEE1 passenger vehicle, built for static an
 | **Advanced Autonomous Systems** | Simulation and route planning; an infinite-seed Gazebo and RViz simulation where every seed generates a different rubble field | ROS 2, Gazebo, RViz, Python, Hybrid A* |
 | **Swarm UAV** | Active 2026 project | |
 | **Polar Research** | Team captain, TÜBİTAK polar research | |
-| **Robotaxi: Ready-made Vehicle** | Simulation and vehicle kinematics, including a real-time CARLA simulation connected through a ROS 2 bridge | CARLA, ROS 2, Python |
+| **Robotaxi: Ready-made Vehicle** | Simulation and vehicle kinematics, including a real-time CARLA simulation with a Blender-built track model, connected through a ROS 2 bridge | CARLA, Blender, ROS 2, Python |
 
 **Open source**
 
@@ -169,7 +169,7 @@ Ankara Üniversitesi Bilgisayar Mühendisliği ikinci sınıf öğrencisiyim. Ot
 - **İleri Otonom Sistemler**: simülasyon ve rota planlama; her tohumun farklı bir moloz sahası ürettiği sonsuz tohumlu simülasyon (ROS 2, Gazebo, RViz, Python, Hybrid A*)
 - **Sürü İHA**
 - **Kutup Araştırmaları**: takım kaptanı, TÜBİTAK kutup araştırmaları
-- **Robotaksi Hazır Araç**: simülasyon ve araç kinematiği; CARLA üzerinde gerçek zamanlı simülasyon (CARLA, ROS 2, Python)
+- **Robotaksi Hazır Araç**: simülasyon ve araç kinematiği; pist modeli Blender'da hazırlanan, CARLA üzerinde gerçek zamanlı simülasyon (CARLA, Blender, ROS 2, Python)
 
 **Açık kaynak projeler**
 - **[MTA Atölye Malzeme Takip Sistemi](https://github.com/yigitozc/mta-atolye-takip)**: öğrencilerin malzeme talep ettiği, koordinatörlerin onaylayıp teslim ettiği web uygulaması
