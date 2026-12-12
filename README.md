@@ -6,7 +6,7 @@
   <a href="https://yigitozc.github.io"><img src="https://img.shields.io/badge/Portfolio-14181f?style=for-the-badge&logo=githubpages&logoColor=F6E09B" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/yi%C4%9Fit-%C3%B6z%C3%A7elik-386645382"><img src="https://img.shields.io/badge/LinkedIn-14181f?style=for-the-badge&logo=linkedin&logoColor=F6E09B" alt="LinkedIn"></a>
   <a href="mailto:yigitozcelik88@gmail.com"><img src="https://img.shields.io/badge/Email-14181f?style=for-the-badge&logo=gmail&logoColor=F6E09B" alt="Email"></a>
-  <a href="https://yigitozc.github.io/assets/Yigit_Ozcelik_CV.pdf"><img src="https://img.shields.io/badge/CV-14181f?style=for-the-badge&logo=readdotcv&logoColor=F6E09B" alt="CV"></a>
+  <a href="https://yigitozc.github.io/assets/Ahmet_Yigit_Ozcelik_CV_TR_ATS.pdf"><img src="https://img.shields.io/badge/CV-14181f?style=for-the-badge&logo=readdotcv&logoColor=F6E09B" alt="CV"></a>
 </p>
 
 <p align="center">
