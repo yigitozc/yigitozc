@@ -126,7 +126,7 @@ Inventory and request system for the National Technology Workshop. Students requ
 
 ## 📜 Certifications
 
-- **Certificate of Appreciation**: TÜBİTAK National Technology Workshops · November Break Training · *16–22 Nov 2026*
+- **November Break Training**: TÜBİTAK National Technology Workshops, Ankara University · *16–22 Nov 2026* · certificate of appreciation for taking part as an instructor
 - **Programming with Python**: MATHCOM · Ankara University · *Nov 2025*
 
 ## 🤝 Active communities
@@ -182,7 +182,7 @@ Ankara Üniversitesi Bilgisayar Mühendisliği ikinci sınıf öğrencisiyim. Ot
 
 **Diller:** Türkçe (ana dil) · İngilizce (sınırlı mesleki yeterlilik) · Japonca (başlangıç)
 
-**Sertifikalar:** Teşekkür Belgesi, TÜBİTAK Milli Teknoloji Atölyeleri Kasım Ara Tatili Eğitimi (16–22 Kasım 2026) · MATHCOM Python ile Programlama Eğitimi, Ankara Üniversitesi (Kasım 2025)
+**Sertifikalar:** Kasım Ara Tatili Eğitimi, TÜBİTAK Milli Teknoloji Atölyeleri, Ankara Üniversitesi (16–22 Kasım 2026; eğitmen olarak katılım için teşekkür belgesi) · MATHCOM Python ile Programlama Eğitimi, Ankara Üniversitesi (Kasım 2025)
 
 **Aktif olarak görev aldığım topluluklar**
 - **CORE Öğrenci Topluluğu**, Ankara Üniversitesi: Yönetim Kurulu Üyesi (2025 – devam ediyor)
