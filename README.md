@@ -29,11 +29,12 @@ class Yigit:
 
 | | |
 |---|---|
-| **Python** | ROS 2 nodes and simulation tooling: an infinite-seed Gazebo test field with batch runs across many seeds, Gazebo vehicle models generated from Blender meshes, tools around a CARLA and ROS 2 bridge |
-| **ROS 2** | Autonomous bus-stop manoeuvre and the system architecture of the Robotaxi stack |
-| **TypeScript · React** | Frontend of the MTA tracking system, a PWA with TanStack, Zod, Tailwind CSS and Keycloak |
-| **JavaScript · Canvas** | Library-free lidar, occupancy grid and A* simulation on my website; MTA inventory app |
-| **Blender** | 3D model of the unmanned ground vehicle, carried into Gazebo |
+| **Python** | ROS 2 nodes and simulation tooling: Gazebo model generators from STEP and Blender sources, an infinite-seed Gazebo test field with batch scoring, Lanelet2 to OpenDRIVE map generation, a CARLA bridge with a 1:1 vehicle physics profile |
+| **C++** | Gazebo plugins for track-to-ground contact and sliding obstacles in the UGV simulation |
+| **ROS 2** | Autonomous bus-stop manoeuvre and the Robotaxi stack architecture; ROS 2 packages, launch files, RViz setups and mission chains for the UGV simulations |
+| **TypeScript · React** | Frontend of the MTA tracking platform across 17 merged PRs: Keycloak PKCE sign-in, TanStack Router and Query, React Hook Form with Zod, Vitest and Playwright tests |
+| **JavaScript · Canvas** | Library-free lidar ray casting, occupancy grid, A* replanning and path tracking on my portfolio site |
+| **Blender** | Vehicle models kept in sync with Gazebo, textured track surfaces for CARLA |
 
 ## 🎓 Education
 
@@ -46,7 +47,7 @@ class Yigit:
 **National Technology Workshop (MTA)**<br>
 *Workshop tracking system · Frontend development · Sep 2026 – present*
 
-I work on the frontend of the workshop's tracking system, a React and TypeScript progressive web app where students request materials and workshop staff manage approvals and hand-overs.
+Frontend of the workshop tracking platform, a React and TypeScript PWA, across 17 merged pull requests: Keycloak (OIDC, PKCE) sign-in and Gateway API client, student catalog, request, loan and return flows, staff area for product management, approval and hand-over, coordinator account approval and role assignment, notification inbox, Excel import preview with row-level validation; tested with Vitest and Playwright in GitHub Actions CI.
 
 ## 🏁 Competitions
 
@@ -70,13 +71,13 @@ An end-to-end autonomy stack for the BEE1 passenger vehicle, built for static an
 
 | Project | Work | Stack |
 |---|---|---|
-| **Unmanned Ground Vehicle (İKA)** | Team captain, part of the whole process; the vehicle's simulation is my area: Blender model and Gazebo model generation | ROS 2, Gazebo, Blender, Python |
-| **Advanced Autonomous Systems** | Simulation and route planning; an infinite-seed Gazebo and RViz simulation where every seed generates a different rubble field | ROS 2, Gazebo, RViz, Python, Hybrid A* |
+| **Unmanned Ground Vehicle (İKA)** | Team captain, simulation: ROS 2 Gazebo package for ATV and tracked variants, Python STEP/Blender model generators, C++ Gazebo plugins, 3D LiDAR and camera placement checked by ray-occlusion analysis | ROS 2, Gazebo, C++, Python, Blender |
+| **Advanced Autonomous Systems** | Simulation and route planning: ATV adapted to the spec in Gazebo (5.48 kg vs 10 kg, 15° ramps), infinite-seed rubble-course test field scored in batch runs | ROS 2, Gazebo, RViz, Blender, Python, Hybrid A* |
 | **Swarm UAV** | Active 2026 project | |
 | **Polar Research** | Team captain, TÜBİTAK polar research | |
-| **Robotaxi: Ready-made Vehicle** | Simulation and vehicle kinematics, including a real-time CARLA simulation with a Blender-built track model, connected through a ROS 2 bridge | CARLA, Blender, ROS 2, Python |
+| **Robotaxi: Ready-made Vehicle** | Simulation and vehicle kinematics: CARLA–ROS 2 bridge with a 1:1 BEE1 physics profile, CARLA map from Lanelet2 as OpenDRIVE (243 roads, 1.3 cm RMS), surfaces textured in Blender | CARLA, ROS 2, Python, Lanelet2, Blender |
 
-**Open source**
+**Web projects**
 
 <table>
 <tr>
@@ -92,8 +93,8 @@ Inventory and request system for the National Technology Workshop. Students requ
 </td>
 <td width="50%" valign="top">
 
-### 🗺️ [Portfolio site](https://github.com/yigitozc/yigitozc.github.io)
-My personal site at [yigitozc.github.io](https://yigitozc.github.io). Its simulation implements frontier-based exploration: lidar ray casting, an occupancy grid, A* replanning and path tracking, with no libraries.
+### 🗺️ [Personal portfolio website](https://github.com/yigitozc/yigitozc.github.io)
+[yigitozc.github.io](https://yigitozc.github.io), plain HTML, CSS and JavaScript: canvas simulation of frontier exploration with lidar ray casting, an occupancy grid and A* replanning; bilingual with light and dark themes; GitHub Actions job rendering my activity radar via GraphQL; CV generated with Python and headless Chrome.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -106,7 +107,6 @@ My personal site at [yigitozc.github.io](https://yigitozc.github.io). Its simula
 **Other projects** (source code not public)
 
 - **Edge AI Perception Pod**: HackAntarktika project, an edge AI perception module for polar field conditions
-- **MTA Tracking Platform**: team project with a separate frontend, API gateway and Java backend, where I work on the frontend
 
 ## 🛠️ Tech stack
 
@@ -126,6 +126,7 @@ My personal site at [yigitozc.github.io](https://yigitozc.github.io). Its simula
 
 ## 📜 Certifications
 
+- **Certificate of Appreciation**: TÜBİTAK National Technology Workshops · November Break Training · *16–22 Nov 2026*
 - **Programming with Python**: MATHCOM · Ankara University · *Nov 2025*
 
 ## 🤝 Active communities
@@ -152,36 +153,36 @@ Ankara Üniversitesi Bilgisayar Mühendisliği ikinci sınıf öğrencisiyim. Ot
 **Eğitim:** Ankara Üniversitesi, Bilgisayar Mühendisliği (2025 → devam ediyor) · Ortalama 3.23
 
 **Neyle ne yaptım**
-- **Python**: ROS 2 düğümleri ve simülasyon araçları (sonsuz tohumlu Gazebo test sahası, Blender'dan Gazebo model üretimi, CARLA ve ROS 2 köprüsü araçları)
-- **ROS 2**: Robotaksi yazılımında otonom durak manevrası ve sistem mimarisi
-- **TypeScript · React**: MTA takip sisteminin frontend'i
-- **JavaScript · Canvas**: kişisel sitemdeki kütüphanesiz LiDAR ve A* simülasyonu, MTA malzeme takip uygulaması
-- **Blender**: insansız kara aracının 3D modeli
+- **Python**: ROS 2 düğümleri ve simülasyon araçları (STEP/Blender'dan Gazebo model üreticileri, sonsuz tohumlu Gazebo test sahası, Lanelet2'den OpenDRIVE harita, 1:1 fizik profilli CARLA köprüsü)
+- **C++**: İKA simülasyonunda palet teması ve kayar engeller için Gazebo eklentileri
+- **ROS 2**: Robotaksi'de otonom durak manevrası ve sistem mimarisi; İKA simülasyonları için ROS 2 paketleri, launch dosyaları ve görev zincirleri
+- **TypeScript · React**: 17 birleştirilmiş PR ile MTA takip platformunun frontend'i (Keycloak PKCE, TanStack, Zod, Vitest, Playwright)
+- **JavaScript · Canvas**: portfolyo sitemdeki kütüphanesiz LiDAR ışın izleme, doluluk ızgarası ve A* simülasyonu
+- **Blender**: Gazebo ile eşitlenen araç modelleri, CARLA için dokulu pist yüzeyleri
 
 **Deneyim**
-- **Milli Teknoloji Atölyesi (MTA)** (Eylül 2026 – devam ediyor): atölye takip sisteminin frontend tarafında çalışıyorum (React, TypeScript)
+- **Milli Teknoloji Atölyesi (MTA)** (Eylül 2026 – devam ediyor): atölye takip platformunun React ve TypeScript PWA frontend'i, 17 birleştirilmiş PR: Keycloak girişi, öğrenci kataloğu, talep/ödünç/iade akışları, personel alanı, koordinatör onayı ve rol ataması, bildirim kutusu, Excel içe aktarma önizlemesi; Vitest ve Playwright testleri
 
 **Katıldığım yarışmalar**
 - **TEKNOFEST 2026 Robotaksi Binek Otonom Araç Yarışması** (hazır araç kategorisi, AUtomotion-R, finalist): BEE1 binek aracı için uçtan uca otonom sürüş yazılımı. CLRerNet ile şerit algılama, YOLO ile trafik işareti ve ışık tespiti, Velodyne LiDAR ile engel algılama, Xsens MTi GNSS/INS ile konumlama, Lanelet2 ve davranış ağacı ile planlama; ROS 2 Foxy ve Docker. İşe otonom durak manevrasıyla başladım, sonrasında sistemin tüm mimarisine hâkim oldum. Kaynak kodu paylaşılmıyor.
 
 **Aktif projeler · 2026** (kaynak kodu paylaşılmıyor)
-- **İnsansız Kara Aracı (İKA)**: takım kaptanı olarak genel süreçte yer alıyorum, aracın simülasyon kısmı bende; Blender modeli ve Gazebo model üretimi (ROS 2, Gazebo, Blender, Python)
-- **İleri Otonom Sistemler**: simülasyon ve rota planlama; her tohumun farklı bir moloz sahası ürettiği sonsuz tohumlu simülasyon (ROS 2, Gazebo, RViz, Python, Hybrid A*)
+- **İnsansız Kara Aracı (İKA)**: takım kaptanı, simülasyon; ATV ve paletli varyantlar için ROS 2 Gazebo paketi, STEP/Blender model üreticileri, C++ Gazebo eklentileri, ışın kapanma analiziyle doğrulanan 3D LiDAR ve kamera yerleşimi
+- **İleri Otonom Sistemler**: simülasyon ve rota planlama; ATV'nin şartnameye uyarlanması (10 kg sınırına karşı 5,48 kg, 15° rampa) ve toplu koşularla puanlanan sonsuz tohumlu moloz parkuru
 - **Sürü İHA**
 - **Kutup Araştırmaları**: takım kaptanı, TÜBİTAK kutup araştırmaları
-- **Robotaksi Hazır Araç**: simülasyon ve araç kinematiği; pist modeli Blender'da hazırlanan, CARLA üzerinde gerçek zamanlı simülasyon (CARLA, Blender, ROS 2, Python)
+- **Robotaksi Hazır Araç**: simülasyon ve araç kinematiği; 1:1 BEE1 fizik profilli CARLA–ROS 2 köprüsü, Lanelet2'den OpenDRIVE harita (243 yol, 1,3 cm RMS), Blender'da dokulu yüzeyler
 
-**Açık kaynak projeler**
+**Web projeleri**
 - **[MTA Atölye Malzeme Takip Sistemi](https://github.com/yigitozc/mta-atolye-takip)**: öğrencilerin malzeme talep ettiği, koordinatörlerin onaylayıp teslim ettiği web uygulaması
-- **[Portfolyo sitesi](https://yigitozc.github.io)**: sınır tabanlı keşif simülasyonu içeren kişisel sitem: LiDAR ışın izleme, doluluk ızgarası, A* ile yeniden planlama
+- **[Kişisel portfolyo sitesi](https://yigitozc.github.io)**: saf HTML, CSS ve JavaScript; LiDAR ışın izleme, doluluk ızgarası ve A* ile keşif simülasyonu, GraphQL ile aktivite radarı çizen GitHub Actions işi, Python ve headless Chrome ile üretilen CV
 
 **Diğer projeler** (kaynak kodu paylaşılmıyor)
 - **Edge AI Otonom Algı Podu**: HackAntarktika projesi; kutup saha koşulları için uç yapay zekâ tabanlı algı modülü
-- **MTA Takip Platformu**: ayrı frontend, API gateway ve Java backend içeren takım projesi; frontend tarafında çalışıyorum
 
 **Diller:** Türkçe (ana dil) · İngilizce (sınırlı mesleki yeterlilik) · Japonca (başlangıç)
 
-**Sertifikalar:** MATHCOM Python ile Programlama Eğitimi, Ankara Üniversitesi (Kasım 2025)
+**Sertifikalar:** Teşekkür Belgesi, TÜBİTAK Milli Teknoloji Atölyeleri Kasım Ara Tatili Eğitimi (16–22 Kasım 2026) · MATHCOM Python ile Programlama Eğitimi, Ankara Üniversitesi (Kasım 2025)
 
 **Aktif olarak görev aldığım topluluklar**
 - **CORE Öğrenci Topluluğu**, Ankara Üniversitesi: Yönetim Kurulu Üyesi (2025 – devam ediyor)
